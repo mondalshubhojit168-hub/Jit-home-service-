@@ -9,5 +9,371 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
 
+        body {
+            background-color: #f8f9fa;
+            color: #212529;
+            line-height: 1.5;
+        }
+
+        /* Header */
+        header {
+            background: #ffffff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        header .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #007bff;
+            letter-spacing: -0.5px;
+        }
+
+        header nav a {
+            margin-left: 24px;
+            text-decoration: none;
+            color: #495057;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        header .btn-book {
+            background: #007bff;
+            color: #fff;
+            padding: 10px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            box-shadow: 0 2px 4px rgba(0,123,255,0.2);
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+            color: #fff;
+            padding: 80px 5%;
+            text-align: center;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+        }
+
+        .hero h1 {
+            font-size: 2.75rem;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #e9ecef;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 60px 5%;
+        }
+
+        .services header {
+            background: transparent;
+            box-shadow: none;
+            padding: 0;
+            margin-bottom: 40px;
+            justify-content: flex-start;
+        }
+
+        .services h2 {
+            font-size: 2rem;
+            color: #343a40;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .service-card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #e9ecef;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.08);
+        }
+
+        .service-card .card-content {
+            padding: 24px;
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+            color: #212529;
+        }
+
+        .service-card p {
+            color: #6c757d;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .service-card .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 24px;
+            background-color: #f8f9fa;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .service-card .price {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #212529;
+        }
+
+        .service-card .btn-card-book {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        /* Booking Section */
+        .booking {
+            padding: 60px 5%;
+            background: #ffffff;
+            border-radius: 20px;
+            margin: 0 5%;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        .booking h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+        }
+
+        .booking-form {
+            max-width: 700px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .booking-form input, select, textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #ced4da;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        .booking-form input:focus, select:focus, textarea:focus {
+            border-color: #007bff;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(0,123,255,0.15);
+        }
+
+        .booking-form textarea, .booking-form select {
+            grid-column: span 2;
+        }
+
+        .booking-form button {
+            grid-column: span 2;
+            padding: 16px;
+            background: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background: #212529;
+            color: #fff;
+            padding: 60px 5% 40px;
+            margin-top: 60px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        footer h4 {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer ul li {
+            margin-bottom: 10px;
+        }
+
+        footer ul li a {
+            color: #adb5bd;
+            text-decoration: none;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #343a40;
+            padding-top: 20px;
+            text-align: center;
+            color: #6c757d;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .booking-form { grid-template-columns: 1fr; }
+            .booking-form textarea, .booking-form select, .booking-form button { grid-column: span 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">UrbanServe</div>
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#booking" class="btn-book">Book Now</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Quality Home Services, On Demand</h1>
+        <p>Experience reliable and affordable professional services at your doorstep.</p>
+    </section>
+
+    <section class="services" id="services">
+        <header>
+            <h2>Our Services</h2>
+        </header>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="card-content">
+                    <h3>Home Cleaning</h3>
+                    <p>Deep cleaning for your living space by verified professionals.</p>
+                </div>
+                <div class="price-row">
+                    <span class="price">₹499</span>
+                    <a href="#booking" class="btn-card-book">Book</a>
+                </div>
+            </div>
+            
+            <div class="service-card">
+                <div class="card-content">
+                    <h3>AC Repair & Service</h3>
+                    <p>Complete maintenance, gas refill, and cooling check.</p>
+                </div>
+                <div class="price-row">
+                    <span class="price">₹399</span>
+                    <a href="#booking" class="btn-card-book">Book</a>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="card-content">
+                    <h3>Plumbing Services</h3>
+                    <p>Expert solutions for pipes, taps, leakage, and bathroom fittings.</p>
+                </div>
+                <div class="price-row">
+                    <span class="price">₹299</span>
+                    <a href="#booking" class="btn-card-book">Book</a>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="card-content">
+                    <h3>Salon at Home</h3>
+                    <p>Grooming and beauty services in the comfort of your home.</p>
+                </div>
+                <div class="price-row">
+                    <span class="price">₹599</span>
+                    <a href="#booking" class="btn-card-book">Book</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="booking" id="booking">
+        <h2>Book a Service</h2>
+        <form class="booking-form" action="#" method="POST">
+            <input type="text" placeholder="Your Name" required>
+            <input type="tel" placeholder="Phone Number" required>
+            
+            <select required>
+                <option value="">Select Service</option>
+                <option value="cleaning">Home Cleaning</option>
+                <option value="ac">AC Repair & Service</option>
+                <option value="plumbing">Plumbing Services</option>
+                <option value="salon">Salon at Home</option>
+            </select>
+            
+            <input type="date" required>
+            
+            <textarea placeholder="Complete Address" rows="3" required></textarea>
+            
+            <button type="submit">Confirm Booking</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h4>UrbanServe</h4>
+                <p style="color: #adb5bd; font-size: 0.9rem;">Your trusted partner for daily home maintenance and care.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact Details</h4>
+                <p style="color: #adb5bd; font-size: 0.9rem;">Email: support@urbanserve.com</p>
+                <p style="color: #adb5bd; font-size: 0.9rem;">Phone: +91 98765 43210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 UrbanServe. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
